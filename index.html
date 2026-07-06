@@ -361,6 +361,10 @@
           root.style.padding = '24px';
           root.style.borderRadius = '16px';
         }
+        // html2canvas は box-shadow を近似描画するため模様が出るので消す
+        doc.querySelectorAll('*').forEach((el) => {
+          el.style.boxShadow = 'none';
+        });
         // html2canvas は CSS 変数やアニメ途中フレームで色/不透明度がずれることがあるので明示指定
         doc.querySelectorAll('.winner').forEach((el) => {
           el.style.animation = 'none';
