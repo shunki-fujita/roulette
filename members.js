@@ -1,7 +1,7 @@
 window.MEMBERS = [
-  "Alice",
-  "Bob",
-  "Charlie",
-  "Dan",
-  "Eve",
+  "石井",
+  "竹村",
+  "藤井",
+  "三村",
+  "森本",
 ];
